@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Strong Tower Consulting Freight Intelligence is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://strongtoweronline.com/
+Strong Tower Consulting, LLC, based in Forest City, Iowa since 2008, provides independent freight technology advisory services. They specialize in transportation management system (TMS) selection, data strategy, SQL data mining, EDI integration, and AI-enabled freight analytics. Their consulting helps shippers and carriers optimize processes, adopt open tools, and leverage AI without requiring software purchases.
+
+**Areas:** Freight Consulting · TMS Advisory · AI Enablement · Data Mining · EDI Integration · Transportation IT · Carrier CIO · Logistics Software
+
+## Strong Tower Consulting Freight Intelligence on APIs.io
+
+Everything profiled for Strong Tower Consulting Freight Intelligence is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/strongtoweronline-com/](https://apis.io/providers/strongtoweronline-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Strong Tower Consulting Freight Intelligence Entity & Agent Discovery API](https://apis.io/apis/strongtoweronline-com/strongtoweronline-com-entity-agent-discovery-api/) — Static JSON-LD, entity profiles, and browser tool catalogs for search engines and AI agents.
+- [Strong Tower Consulting Freight Intelligence Live Freight API v1 API](https://apis.io/apis/strongtoweronline-com/strongtoweronline-com-live-freight-api-v1-api/) — Zero-auth edge JSON endpoints served by Cloudflare Pages Functions with CORS enabled.
+- [Strong Tower Consulting Freight Intelligence Open Federal Freight Datasets API](https://apis.io/apis/strongtoweronline-com/strongtoweronline-com-open-federal-freight-datasets-api/) — Static federal U.S. EIA and U.S. DOT FMCSA aggregate JSON datasets published under CC-BY-4.0.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Strongtoweronline Com Webhooks](https://apis.io/asyncapis/strongtoweronline-com/strongtoweronline-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Strong Tower Consulting Freight Intelligence Agentic Access](https://apis.io/agentic-access/strongtoweronline-com/strongtoweronline-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DieselFscResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-diesel-fsc-response/)
+- [EdiValidateResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-edi-validate-response/)
+- [EntityResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-entity-response/)
+- [FmcsaCensusResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-fmcsa-census-response/)
+- [FreightMathResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-freight-math-response/)
+- [LtlDensityResponse](https://apis.io/schemas/strongtoweronline-com/strongtoweronline-com-ltl-density-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Strongtoweronline Com Context](https://apis.io/jsonld/strongtoweronline-com/strongtoweronline-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Strong Tower Consulting Freight Intelligence API Rules](https://apis.io/rules/strongtoweronline-com/strongtoweronline-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Strong Tower Consulting Freight Intelligence Domain Security](https://apis.io/security/strongtoweronline-com/strongtoweronline-com-domain-security/)
+- [Strong Tower Consulting Freight Intelligence Vulnerability Disclosure](https://apis.io/security/strongtoweronline-com/strongtoweronline-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://strongtoweronline.com/)
+- [Documentation](https://dev.strongtoweronline.com/)
+- [Getting started](https://strongtoweronline.com/insights/brokerage-carrier-packet-fraud-prevention-runbook)
+- [Support](https://strongtoweronline.com/support)
+- [Security](https://strongtoweronline.com/.well-known/security.txt)
+- [Terms of service](https://strongtoweronline.com/legal/terms)
+- [Privacy policy](https://strongtoweronline.com/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.9** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 87.5 |
+| Contract quality | 66.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 38.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 21.7** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/strongtoweronline-com/](https://apis.io/providers/strongtoweronline-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Strong Tower Consulting Freight Intelligence: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/strongtoweronline-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
